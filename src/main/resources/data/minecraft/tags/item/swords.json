@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "longswords:wooden_longsword",
+    "longswords:stone_longsword",
+    "longswords:iron_longsword",
+    "longswords:golden_longsword",
+    "longswords:diamond_longsword",
+    "longswords:netherite_longsword"
+  ]
+}
