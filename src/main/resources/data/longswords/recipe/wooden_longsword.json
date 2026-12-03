@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  D",
+    " D ",
+    "S  "
+  ],
+  "key": {
+    "D": {
+      "tag": "minecraft:planks"
+    },
+    "S": {
+      "item": "minecraft:wooden_sword"
+    }
+  },
+  "result": {
+    "id": "longswords:wooden_longsword",
+    "count": 1
+  }
+}

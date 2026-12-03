@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "longswords:item/iron_longsword_gui"
+  }
+}

@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "dev.withered.longswords.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"client.render.item.ItemRendererMixin",
+		"client.render.item.ModelBakeryMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
